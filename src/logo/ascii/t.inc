@@ -39,6 +39,17 @@ static const FFlogo T[] = {
         },
     },
     #endif
+    #ifdef FASTFETCH_DATATEXT_LOGO_TAOCI
+    // Taoci
+    {
+        .names = { "Taoci" },
+        .lines = FASTFETCH_DATATEXT_LOGO_TAOCI,
+        .colors = {
+            FF_COLOR_FG_RED,
+            FF_COLOR_FG_DEFAULT,
+        },
+    },
+    #endif
     #ifdef FASTFETCH_DATATEXT_LOGO_TATRA
     // Tatra
     {
